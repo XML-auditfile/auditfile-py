@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "xml-auditfile"
-version = "0.1.0a0"
+version = "1.0.0"
 description = "Streaming reader for Dutch tax audit files (XAF and related), following auditfile-spec."
 readme = "README.md"
 license = "Apache-2.0"
